@@ -1,0 +1,21 @@
+# Claude Code 备份 - Git Ignore
+
+# 配置文件（包含敏感信息）
+.claude.json
+.settings.json
+
+# API Keys 和凭证
+.env
+*.pem
+*.key
+
+# 项目特定配置（路径不同步）
+todos/
+cache/
+statsig/
+agents/
+
+# 临时文件
+*.tmp
+*.log
+.DS_Store

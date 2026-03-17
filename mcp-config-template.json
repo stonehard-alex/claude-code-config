@@ -1,0 +1,60 @@
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"],
+      "env": {},
+      "type": "stdio"
+    },
+    "brave-search": {
+      "command": "npx",
+      "args": ["-y", "@brave/brave-search-mcp-server", "--brave-api-key", "YOUR_BRAVE_API_KEY"],
+      "env": {},
+      "type": "stdio"
+    },
+    "tavily": {
+      "command": "npx",
+      "args": ["-y", "tavily-mcp"],
+      "env": {
+        "TAVILY_API_KEY": "YOUR_TAVILY_API_KEY"
+      },
+      "type": "stdio"
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest"],
+      "env": {},
+      "type": "stdio"
+    },
+    "zotero-mcp": {
+      "command": "YOUR_ZOTERO_MCP_PATH",
+      "args": [],
+      "env": {},
+      "type": "stdio"
+    },
+    "github": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-github"],
+      "env": {},
+      "type": "stdio"
+    },
+    "memory": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-memory"],
+      "env": {},
+      "type": "stdio"
+    },
+    "pubmed": {
+      "command": "npx",
+      "args": ["mcp-pubmed-llm-server"],
+      "env": {},
+      "type": "stdio"
+    },
+    "papers": {
+      "command": "npx",
+      "args": ["aigroup-paper-mcp"],
+      "env": {},
+      "type": "stdio"
+    }
+  }
+}
